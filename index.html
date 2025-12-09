@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JWT Role Example</title>
+  <style>
+    .hidden { display: none; }
+    .page { padding: 20px; border: 1px solid #ddd; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <h1>Role Based Access Example (Frontend Only)</h1>
+
+  <div id="login-page" class="page">
+    <h2>Login</h2>
+    <input id="email" placeholder="Email"><br><br>
+    <input id="password" placeholder="Password" type="password"><br><br>
+    <button id="loginBtn">Login</button>
+  </div>
+
+  <div id="user-page" class="page hidden">
+    <h2>User Dashboard</h2>
+    <p>Welcome! You are logged in as a USER or ADMIN.</p>
+    <button id="goAdminBtn">Go to Admin Page</button>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <div id="admin-page" class="page hidden">
+    <h2>Admin Dashboard</h2>
+    <p>Only admin can see this page.</p>
+    <button id="goUserBtn">Go to User Page</button>
+    <button id="logoutBtn">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
